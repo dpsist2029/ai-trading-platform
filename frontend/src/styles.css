@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+body { margin: 0; background: #0b0e11; color: #edf2f7; }
+.shell { min-height: 100vh; display: grid; grid-template-columns: 240px 1fr; }
+.sidebar { background: #11161c; border-right: 1px solid #25313d; padding: 24px 18px; }
+.sidebar h1 { font-size: 20px; margin: 0 0 28px; }
+.sidebar nav { display: grid; gap: 8px; }
+.sidebar a { height: 40px; display: flex; align-items: center; gap: 10px; color: #aab7c4; padding: 0 10px; border-radius: 8px; }
+.sidebar a.active, .sidebar a:hover { background: #1d2730; color: #ffffff; }
+.workspace { padding: 24px; display: grid; gap: 18px; align-content: start; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.topbar p { margin: 0 0 4px; color: #8ea0b2; font-size: 13px; }
+.topbar h2 { margin: 0; font-size: 28px; font-weight: 700; }
+button { height: 38px; border: 1px solid #2f3d49; background: #162026; color: #dce7ef; display: inline-flex; align-items: center; gap: 8px; border-radius: 8px; padding: 0 12px; }
+.metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.metric { border: 1px solid #26323d; background: #111820; border-radius: 8px; padding: 16px; display: grid; gap: 6px; }
+.metric div { color: #2dd4bf; }
+.metric span { color: #8fa1b2; font-size: 13px; }
+.metric strong { font-size: 24px; }
+.panel { border: 1px solid #26323d; background: #101418; border-radius: 8px; padding: 14px; }
+.chart { width: 100%; min-height: 360px; }
+.lower { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.tablePane { border: 1px solid #26323d; background: #111820; border-radius: 8px; padding: 16px; }
+h3 { margin: 0 0 12px; font-size: 16px; }
+table { width: 100%; border-collapse: collapse; color: #dce7ef; }
+td { border-top: 1px solid #24303a; padding: 10px 4px; }
+td:last-child { text-align: right; color: #2dd4bf; }
+@media (max-width: 900px) { .shell { grid-template-columns: 1fr; } .sidebar { border-right: 0; border-bottom: 1px solid #25313d; } .metrics, .lower { grid-template-columns: 1fr; } .topbar { align-items: flex-start; flex-direction: column; } }
